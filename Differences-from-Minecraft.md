@@ -3,11 +3,11 @@ Sinecraft is based on [_Minecraft_](https://minecraft.net), which is a popular 3
 ## Environment
 * The world does not have a terrain, and is instead a superflat world. Structures such as trees are added to allow the game to be played in Survival mode.
 * The ground blocks on the superflat world cannot be destroyed. Their edges are also not rendered, however, the horizon line is.
-* Entities do not exist in Sinecraft, since this could be impractical from a performance perspective.
 
 ## Gameplay
 * There is only a subset of blocks present in Sinecraft, compared to Minecraft. The block IDs in Sinecraft are the same as those in the older versions of Minecraft (when the block IDs were numerical).
 * Tools that are used to destroy blocks do not posess durability points, but instead, crafting these tools gives the user 16 of them. When a tool is used to destroy a block, its quantity decreases by one to simulate the durability points system.
+* Entities do not exist in Sinecraft, since this could be impractical from a performance perspective.
 
 ## Survival inventory
 * The inventory only has 24 slots (including the hotbar), compared to the 36 slots in Minecraft (discounting the armour slots).
