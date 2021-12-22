@@ -3,6 +3,7 @@ Sinecraft is based on [_Minecraft_](https://minecraft.net), which is a popular 3
 ## Environment
 * The world does not have a terrain, and is instead a superflat world. Structures such as trees are added to allow the game to be played in Survival mode.
 * The ground blocks on the superflat world cannot be destroyed. Their edges are also not rendered, however, the horizon line is.
+* Entities do not exist in Sinecraft, since this could be impractical from a performance perspective.
 
 ## Gameplay
 * There is only a subset of blocks present in Sinecraft, compared to Minecraft. The block IDs in Sinecraft are the same as those in the older versions of Minecraft (when the block IDs were numerical).
